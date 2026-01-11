@@ -1,0 +1,8 @@
+{
+  "version": "1.0.1",
+  "name": "scripts",
+  "type":"module",
+  "bin": {
+    "sortts": "./sortts.js"
+  }
+}
